@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IIJmio SIMとデータ量の組合せ金額早見表">
+    <title>IIJmio SIMとデータ量の組合せ金額早見表</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>IIJmio SIMとデータ量の組合せ金額早見表</h1>
+        <p>必要なSIMを選択してください。</p>
+        
+        <div id="dropdown-container">
+            <div class="dropdown-wrapper">
+                <select class="service-dropdown" onchange="handleDropdownChange(this)">
+                    <option value="">SIMを選択してください</option>
+                    <option value="音声SIM">音声SIM</option>
+                    <option value="音声eSIM">音声eSIM</option>
+                    <option value="データeSIM">データeSIM</option>
+                    <option value="データ">データ</option>
+                    <option value="SMS">SMS</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="button-container">
+            <button id="clear-button" onclick="clearAllDropdowns()">全てクリア</button>
+        </div>
+        
+        <div id="combinations-container">
+            <h2>選択された組合せ</h2>
+            <div id="combinations-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
